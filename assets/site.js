@@ -157,6 +157,12 @@
     });
   }
 
+  // Ofertas con fecha de vencimiento: data-hasta="AAAA-MM-DD" (hora de Bogotá). Al pasar la fecha se ocultan solas.
+  document.querySelectorAll("[data-hasta]").forEach(function (el) {
+    var fin = new Date(el.getAttribute("data-hasta") + "T23:59:59-05:00");
+    if (!isNaN(fin) && new Date() > fin) el.remove();
+  });
+
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();

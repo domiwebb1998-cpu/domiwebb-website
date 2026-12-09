@@ -561,3 +561,43 @@ h3 { font-weight: 600; letter-spacing: -0.02em; color: var(--ink-strong); }
 .post-card .post-cat { font-size: 12.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #A3B3FF; }
 .post-card em { font-style: normal; font-weight: 600; color: #C6D2FF; font-size: 14.5px; }
 .site-footer h4 + ul + h4 { margin-top: 20px; }
+
+/* Planes WAAS y oferta Cliente Fundador (2026-12) */
+.promo-bar { background: linear-gradient(90deg, #4F39F6, #615FFF); color: #fff; font-size: 14.5px; }
+.promo-bar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding-block: 9px; }
+.promo-bar p { margin: 0; flex: 1 1 320px; }
+.promo-bar a { color: #fff; font-weight: 700; white-space: nowrap; }
+.promo-tag { font: 700 11px var(--f-body); letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.18); border-radius: 999px; padding: 3px 10px; }
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-5); align-items: stretch; }
+@media (max-width: 960px) { .plans { grid-template-columns: 1fr; max-width: 560px; } }
+.plan { position: relative; display: flex; flex-direction: column; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-6); box-shadow: var(--shadow-md); }
+.plan-top { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue), 0 24px 48px -24px rgba(97, 95, 255, .55); }
+.plan-badge { position: absolute; top: -12px; right: 20px; background: linear-gradient(to top, var(--orange-cta), var(--orange-cta-top)); color: #fff; font: 700 12px var(--f-body); padding: 4px 12px; border-radius: 999px; }
+.plan h3 { margin: 0; font-size: 22px; }
+.plan-for { margin: 0; color: var(--ink-soft); font-size: 15px; }
+.plan-price { display: flex; align-items: baseline; gap: 8px; }
+.plan-price b { font: 800 30px/1.1 var(--f-display); color: var(--ink-strong); white-space: nowrap; }
+.plan-price span { color: var(--ink-soft); font-size: 14px; }
+.plan-month b { font-size: 22px; color: var(--blue); }
+.plan-founder { margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--blue-soft); color: var(--ink); font-size: 14px; }
+.plan-founder b { color: var(--ink-strong); white-space: nowrap; }
+.plan ul { margin: 4px 0 8px; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; color: var(--ink-soft); }
+.plan li { padding-left: 24px; position: relative; }
+.plan li::before { content: "✓"; position: absolute; left: 0; color: var(--blue); font-weight: 800; }
+.plan .btn { margin-top: auto; justify-content: center; }
+.plan-note { margin-top: var(--s-5); color: var(--ink-soft); font-size: 14px; max-width: 880px; }
+.band-dark .plan-note { color: var(--ink-soft); }
+.compare { width: 100%; border-collapse: collapse; font-size: 15px; }
+.compare th, .compare td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.compare thead th { font-size: 13px; color: var(--ink-soft); font-weight: 600; }
+.compare tbody th { font-weight: 600; color: var(--ink); }
+.compare td b { color: var(--ink-strong); }
+@media (max-width: 480px) { .compare { font-size: 14px; } .compare th, .compare td { padding: 8px 4px; } }
+.promo-short { display: none; }
+@media (max-width: 640px) {
+  .promo-bar { font-size: 13.5px; }
+  .promo-bar .wrap { padding-block: 7px; gap: 4px 10px; }
+  .promo-tag { display: none; }
+  .promo-long, .lead-more { display: none; }
+  .promo-short { display: inline; }
+}
