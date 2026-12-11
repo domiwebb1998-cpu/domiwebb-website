@@ -26,6 +26,7 @@ Regla de oro: **solo propone**. Nada se instala, cambia ni se borra sin la aprob
 | Oferta y precios | `marketing-specialist` | Skills de oferta, pricing, posicionamiento por nicho |
 | Entrega de páginas | `web-developer`, `operations-finance` | Plantillas de sitios por nicho, checklists de entrega, accesibilidad, velocidad |
 | Consultoría | `business-consultant` | Plantillas administrativas/contables y de protección de datos (solo como referencia; fuentes oficiales colombianas mandan) |
+| Licitaciones públicas | `public-tenders`, rutina 14 Licitaciones | Clientes y MCP de SECOP II y datos abiertos de Colombia, extracción de requisitos de pliegos (PDF/Word/Excel), checklists de requisitos habilitantes, análisis de precios adjudicados |
 | Control | `quality-reviewer`, rutina 11 Auditor | Revisión de seguridad de skills, detección de prompt injection, validadores |
 
 Las skills externas ya aprobadas se revisan siempre: `claude-seo` y `marketing-skills` (versión y commit revisado en `docs/operations/INSTALACION.md`).

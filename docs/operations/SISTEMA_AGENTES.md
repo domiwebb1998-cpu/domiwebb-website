@@ -27,6 +27,7 @@ Comparten la verdad en: Pipeline comercial (prospectos), Notion 13 · OFERTA Y P
 | **Validación de áreas + diagnóstico + agenda de cierre** | **09 Director comercial** | Lun a sáb 8:17 | `accionDirector` en cada lead + Notion › 00 · DIRECTOR + aviso al celular |
 | Enviar y mover leads | Dueño (humano) | — | WhatsApp / Instagram; Pipeline |
 | Cliente cerrado → entrega | 09 Director crea la ficha; `operations-finance` y `web-developer` (repositorio) entregan | — | Notion 14 · CLIENTES Y ENTREGAS |
+| Clientes públicos (SECOP II): buscar, validar requisitos, avisar | 14 Licitaciones | Lun a vie 7:27 y 13:27 | Notion 16 · LICITACIONES + correo con checklist + agenda del 09 Director |
 | Salud del sistema | 11 Auditor | Diario 20:17 | Tablero (lo lee el Director al día siguiente) |
 | Resumen al equipo | 12 Correo semanal | Lun 11:17 | Correo |
 
