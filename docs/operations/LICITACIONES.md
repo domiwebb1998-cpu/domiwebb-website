@@ -34,3 +34,12 @@ Documentos: primero la carpeta de Drive del proceso; luego la descarga pública 
 
 ## Indicadores (METRICS.md, sección Licitaciones)
 Procesos revisados, presentados, ganados, tasa de adjudicación, valor adjudicado, tiempo alerta → decisión, valor perdido por no tener RUP, causas de pérdida.
+
+## Evaluación económica (PASO 7B)
+Presupuesto oficial frente a costos de Domiwebb (tarifas APROBADO de Notion 13) más el costo de cumplir requisitos: pólizas, estampillas y contribuciones del municipio o departamento, retenciones, ICA, IVA, GMF y costo de esperar el pago. Precio de mercado según procesos parecidos ya adjudicados. Referencia medida el 2026-12-10 en mínima cuantía UNSPSC 811 (4.390 procesos desde julio de 2025), descuento del ganador frente al precio base por número de ofertas: 0-1 oferta, 0 %; 2 ofertas, 3 %; 3-4, 11 %; 5 o más, 22 % (cuartil más agresivo, 38 %). Precio sugerido = el mayor entre el piso de margen y el precio esperado del ganador. Si queda 20 % o más por debajo del presupuesto, se prepara el desglose de costos por riesgo de oferta artificialmente baja (guía de Colombia Compra Eficiente). Veredicto: participar a un precio, participar con condiciones o no participar.
+
+## Después del cierre: informe de evaluación y subsanación (PASO 11)
+Se lee el informe de verificación o evaluación de cada proceso presentado. Se subsana lo que no da puntaje y ya existía antes del cierre, dentro del plazo: en mínima cuantía, el término que fije la invitación o, si no lo fija, hasta el fin del traslado del informe (Decreto 1082 de 2015, art. 2.2.1.2.1.5.2; Ley 1150 de 2007, art. 5, parágrafo 1, modificado por la Ley 1882 de 2018). No se puede subsanar la garantía de seriedad no entregada, hechos posteriores al cierre ni lo que cambie precio o puntaje. Se revisan también los demás proponentes por si procede una observación. Correo inmediato con lo que hay que subsanar y el plazo; las observaciones las radica el dueño.
+
+## Aprendizaje (PASO 12)
+Biblioteca de requisitos (qué se pide, con qué frecuencia y qué nos hizo subsanar o perder), calibración de precios (nuestro precio frente al ganador) y lecciones vigentes. El checklist marca "Ya nos pasó" en los requisitos que antes causaron problemas. El 13 Investigador y el Director leen estas secciones para proponer cambios.
