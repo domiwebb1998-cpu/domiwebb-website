@@ -19,3 +19,4 @@
 | 2026-11-18 | DW-027 | Cerrada | Director | Revisión del dueño: ninguna rutina muestra Canva en pantalla. La configuración interna conserva la referencia vencida, sin efecto: ningún paso usa Canva |
 | 2026-11-18 | D-033 | Cerrada | Domiwebb (dirección) | Cadena de agentes corregida: Radar, Copywriter, 09 Director comercial, Auditor; 14 ideas cerradas como Producida; docs/operations/SISTEMA_AGENTES.md |
 | 2026-11-18 | D-034 | Cerrada | Domiwebb (dirección) | Pipeline: botones "📸 Enviar Instagram" y "✉️ Enviar correos del día"; 10 Prospección captura correos públicos; 09 Director prepara correos y lee respuestas en Gmail |
+| 2026-12-10 | DW-028 | Cerrada (rutinas) / En validación (PR) | Director | Informe de mejoras 2026-12-10 aplicado: rutinas 03 Copywriter (A-5, A-6), 07 Analytics (A-7), 01 Radar y Pyme al Día (R-20261210-1) actualizadas; claude-seo v2.7.1 escaneado (D-038 a D-040). La instalación del plugin en el equipo de la dirección queda pendiente |
